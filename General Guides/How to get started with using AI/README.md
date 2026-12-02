@@ -4,7 +4,7 @@ Getting familiar with using AI can be kind of scary, especially because there's 
 
 In this repo, a lot of what is featured, (especially guides like this,) are meant to be plug-and-play for anything that you do with a specific model or tool. It's meant to be a general framework for how you can use AI effectively. 
 
-In here, you'll be introduced on how to use AI, what AI even is, and some of the general terms that are used with AI. as well as how to solve problems with AI. 
+In here, you'll be introduced on how to use AI, what AI even is, and some of the general terms that are used with AI. as well as how to solve problems with AI. Start with [Using AI to solve problems: a zero to hero guide](using-ai-to-solve-problems.md), the master guide that ties the whole module together. 
 
 Solving problems will be the theme of this course because AI will always be changing and how we use AI will also always be changing. However, The core principles will never change, (or if they do it will be very little.) 
 
@@ -32,6 +32,6 @@ All you'll need is a device, (computer or phone) a browser, and that's basically
 
 ### Productive use of AI
 
-- How to use skills
-- How to build your first agent
-- How and why to use a harness
+- [How to use skills](how-to-use-skills.md)
+- [How to build your first agent](how-to-build-your-first-agent.md)
+- [How and why to use a harness](how-and-why-to-use-a-harness.md)
